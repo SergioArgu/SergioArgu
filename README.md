@@ -5,5 +5,7 @@ I enjoy learning new technologies, building projects, and improving my programmi
 My goal is to become a skilled full-stack developer and contribute to real-world software projects.
 
 ## Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=SergioArgu&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SergioArgu&layout=compact&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SergioArgu&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SergioArgu&layout=compact&theme=tokyonight" />
+</p>
