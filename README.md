@@ -6,6 +6,7 @@ My goal is to become a skilled full-stack developer and contribute to real-world
 
 ## Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SergioArgu&show_icons=true&theme=tokyonight" style="margin-right: 25px;" />
+  <img src="https://github-readme-stats.vercel.app/api?username=SergioArgu&show_icons=true&theme=tokyonight" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SergioArgu&layout=compact&theme=tokyonight" />
 </p>
